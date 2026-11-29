@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIVER RAID — Atari 2600 Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cabinet">
+    <header class="marquee">
+      <div class="marquee-stripe"></div>
+      <div class="marquee-content">
+        <span class="badge">ATARI 2600 STYLE</span>
+        <h1>RIVER RAID</h1>
+        <div class="toolbar">
+          <button id="btn-sound" class="retro-btn" title="Alternar Som (M)">SOM: ON</button>
+          <button id="btn-crt" class="retro-btn" title="Alternar Efeito CRT (C)">CRT: ON</button>
+          <button id="btn-pause" class="retro-btn" title="Pausar (P)">PAUSAR</button>
+        </div>
+      </div>
+      <div class="marquee-stripe"></div>
+    </header>
+
+    <main class="screen-bezel">
+      <div class="screen-wrapper crt-on" id="screen-wrapper">
+        <canvas id="gameCanvas" width="320" height="420"></canvas>
+        <div class="crt-overlay" aria-hidden="true"></div>
+      </div>
+    </main>
+
+    <footer class="controls-bar">
+      <div class="control-item"><kbd>←</kbd><kbd>→</kbd> ou <kbd>A</kbd><kbd>D</kbd> Mover</div>
+      <div class="control-item"><kbd>↑</kbd><kbd>↓</kbd> ou <kbd>W</kbd><kbd>S</kbd> Velocidade</div>
+      <div class="control-item"><kbd>Espaço</kbd> ou <kbd>Z</kbd> Atirar</div>
+      <div class="control-item"><kbd>P</kbd> Pausar</div>
+      <div class="control-item"><kbd>M</kbd> Som</div>
+    </footer>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="sprites.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
